@@ -1,0 +1,29 @@
+# Compiled output
+target/
+*.class
+
+# Logs
+*.log
+
+# Environment / secrets (NEVER commit)
+.env
+.env.*
+!.env.example
+application-local.properties
+application-secret.properties
+
+# Maven wrapper jar is kept; ignore local Maven cache if any
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+
+# OS files
+.DS_Store
+Thumbs.db
